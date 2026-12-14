@@ -1,6 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.2",
-  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.2.apk",
-  "notes": "防截屏改成按页面生效：只有助记词展示、私钥、PIN 输入、导入/创建钱包这些页面锁屏；首页、收款地址、交易记录、兑换等页面恢复可正常截图和录屏。"
+  "versionCode": 6,
+  "versionName": "0.2.3",
+  "apk": "https://aka.doubaocdn.com/s/cgePbMFeyA",
+  "apk_cdn": "https://aka.doubaocdn.com/s/cgePbMFeyA",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.3.apk",
+  "notes": "1) 启动后自动检查更新（以前只在手动点“检查更新”时才查）；2) 下载源换成 CDN，国内网络更稳；3) 下载失败自动改用系统浏览器下载安装；4) 没有“安装未知应用”权限时先引导去开，不再静默失败；5) 防截屏只锁助记词/私钥/PIN 等敏感页。"
 }
