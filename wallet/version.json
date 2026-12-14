@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.2.4",
-  "apk": "https://aka.doubaocdn.com/s/uepZW1kpdx",
-  "apk_cdn": "https://aka.doubaocdn.com/s/uepZW1kpdx",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.4.apk",
-  "notes": "1) 打开 App 自动检查更新（以前只有手动点才查）；2) 清单双源（jsDelivr + GitHub），下载走 CDN，国内能连上；3) 下载失败自动改用系统浏览器下载；4) 缺“安装未知应用”权限先引导开启；5) 防截屏只锁助记词/私钥/PIN。"
+  "versionCode": 8,
+  "versionName": "0.2.5",
+  "apk": "https://aka.doubaocdn.com/s/JDX0kB7BiO",
+  "apk_cdn": "https://aka.doubaocdn.com/s/JDX0kB7BiO",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.5.apk",
+  "notes": "1) 打开 App 自动检查更新；2) 清单双源并发查、取最新，避免缓存旧版挡住；3) 安装包走 CDN，国内能下完；4) 下载失败自动转系统浏览器；5) 缺安装权限先引导开启；6) 防截屏只锁助记词/私钥/PIN。"
 }
