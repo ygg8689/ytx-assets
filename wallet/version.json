@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.2.5",
-  "apk": "https://aka.doubaocdn.com/s/JDX0kB7BiO",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.5.apk",
-  "notes": "自动更新通道修复版：开机自检更新、双源清单取最高版本、下载走 CDN、失败转浏览器安装。此版之后无需再手动装包。"
+  "versionCode": 9,
+  "versionName": "0.3.0",
+  "apk": "https://aka.doubaocdn.com/s/26VgbeSj5v",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.0.apk",
+  "notes": "安全加固：1) PIN 连续错 5 次锁定，冷却时间递增；2) 助记词关闭前必须核对随机第 N 个单词；3) 转账前强制核对收款地址首尾各 4 位；4) 指纹开关失败会显示具体原因；5) 设置页 YTXS 合约地址改为真实合约。"
 }
