@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.1",
-  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.1.apk",
-  "notes": "1) 运行环境自检页改为显示真实版本号（此前写死的是旧串）；2) 自检页同时显示 build 号，方便核对装的是哪一版。"
+  "versionCode": 5,
+  "versionName": "0.2.2",
+  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.2.apk",
+  "notes": "防截屏改成按页面生效：只有助记词展示、私钥、PIN 输入、导入/创建钱包这些页面锁屏；首页、收款地址、交易记录、兑换等页面恢复可正常截图和录屏。"
 }
