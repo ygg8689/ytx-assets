@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.3.2",
-  "apk": "https://aka.doubaocdn.com/s/hTZJw1wD1I",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.2.apk",
-  "notes": "修复 0.3.1 启动卡在“正在启动”：脚本语法错误已改正；另加启动错误兜底，若再有脚本异常会直接显示错误信息而不是白屏。指纹开启逻辑同 0.3.1。"
+  "versionCode": 12,
+  "versionName": "0.3.3",
+  "apk": "https://aka.doubaocdn.com/s/xv2UkO06L8",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.3.apk",
+  "notes": "修复 GRAM→USDT 兑换失败：旧版 DEX 路由（1.0）的次版本号被错误当成 2，导致“Unsupported dex version 1.2”，现在 GRAM↔USDT、GRAM↔YTXS、USDT→GRAM 全部可正常报价与签名。同时优化 gas 预留提示与“该币对暂无兑换池”的提示文案。"
 }
