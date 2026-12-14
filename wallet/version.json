@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.1",
-  "apk": "https://aka.doubaocdn.com/s/zL5E7OJxwb",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.1.apk",
-  "notes": "修复指纹/人脸验证开启失败：先带锁屏密码兜底，失败自动退回纯指纹；失败时显示具体错误代码。其余同 0.3.0（PIN 锁定、助记词抽查、地址核对、合约地址修正）。"
+  "versionCode": 11,
+  "versionName": "0.3.2",
+  "apk": "https://aka.doubaocdn.com/s/hTZJw1wD1I",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.2.apk",
+  "notes": "修复 0.3.1 启动卡在“正在启动”：脚本语法错误已改正；另加启动错误兜底，若再有脚本异常会直接显示错误信息而不是白屏。指纹开启逻辑同 0.3.1。"
 }
