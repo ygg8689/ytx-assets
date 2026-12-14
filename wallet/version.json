@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "0.2.0",
+  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.0.apk",
+  "notes": "1) 桌面图标改为自适应，圆角/圆形不再裁边；2) 新增启动闪屏，冷启动不再闪白；3) 接入 ston.fi 池子实时价格，YTXS 估值随行情变动；4) 全局禁止截屏录屏；5) 弱网骨架屏 + 失败重试。"
+}
