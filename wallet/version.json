@@ -2,7 +2,6 @@
   "versionCode": 8,
   "versionName": "0.2.5",
   "apk": "https://aka.doubaocdn.com/s/JDX0kB7BiO",
-  "apk_cdn": "https://aka.doubaocdn.com/s/JDX0kB7BiO",
   "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.2.5.apk",
-  "notes": "1) 打开 App 自动检查更新；2) 清单双源并发查、取最新，避免缓存旧版挡住；3) 安装包走 CDN，国内能下完；4) 下载失败自动转系统浏览器；5) 缺安装权限先引导开启；6) 防截屏只锁助记词/私钥/PIN。"
+  "notes": "自动更新通道修复版：开机自检更新、双源清单取最高版本、下载走 CDN、失败转浏览器安装。此版之后无需再手动装包。"
 }
