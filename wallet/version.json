@@ -1,7 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.4",
-  "apk": "https://aka.doubaocdn.com/s/CGb9eBN4j0",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.3.4.apk",
-  "notes": "兑换修复加强版：链内核按版本号强制加载新文件（防 WebView 用旧缓存）、错误提示里直接显示 App 版本与链内核版本、资产选择列表去掉 pTON。GRAM→USDT 已实测可报价并完成本地签名。"
+  "versionCode": 50,
+  "versionName": "0.7.4",
+  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix1.apk",
+  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix1.apk",
+  "sha256": "f7927895ae057831fe34cd43543f3d15cea69b8616be8a4ce230827ac8725f84",
+  "size": 5490157,
+  "notes": "更新提示修复版：旧版本不再被当成新版本推（此前会把 0.3.4 推给 0.6.0 用户）；本机版本号改为读安装包真实值，读不到就不提示更新；安装包已托管到固定地址，之前 0.3.4 的下载链接已失效。",
+  "publishedAt": "2026-12-17T03:35:00Z"
 }
