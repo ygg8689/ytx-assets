@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "0.7.4",
-  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix2.apk",
-  "apk_raw": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix2.apk",
-  "sha256": "2a9df12345981734ceb1ba9af1fed166ebf6b1b6074da0257d3d932a013b1f2a",
-  "size": 5490157,
-  "notes": "更新提示修复版：旧版本不再被当成新版本推（此前会把 0.3.4 推给 0.6.0 用户）；本机版本号改为读安装包真实值，读不到不提示更新；安装包改托管到固定地址，0.3.4 的下载链接已失效。",
-  "publishedAt": "2026-12-17T03:48:00Z"
+ "versionCode": 50,
+ "versionName": "0.7.4",
+ "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix3.apk",
+ "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix3.apk",
+ "sha256": "7a75eadaf6562dc56174097e375ce86d06e4b3a7ce950129abff215a7afe4046",
+ "size": 5490157,
+ "notes": "修复更新提示出错：不再把旧版本当新版推给你；国内网络可直接下载。安装前请核对 SHA256 前后 8 位 7a75eada…afe4046。",
+ "published": "2026-12-17T03:52:00Z"
 }
