@@ -1,10 +1,10 @@
 {
- "versionCode": 50,
- "versionName": "0.7.4",
- "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix3.apk",
- "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.4-hotfix3.apk",
- "sha256": "7a75eadaf6562dc56174097e375ce86d06e4b3a7ce950129abff215a7afe4046",
- "size": 5490157,
- "notes": "修复更新提示出错：不再把旧版本当新版推给你；国内网络可直接下载。安装前请核对 SHA256 前后 8 位 7a75eada…afe4046。",
- "published": "2026-12-17T03:52:00Z"
+ "versionCode": 52,
+ "versionName": "0.7.6",
+ "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.6-hotfix1.apk",
+ "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.6-hotfix1.apk",
+ "sha256": "57ebcd55bd3a45f506990b26b8ccef97dfd8b4555c4ad13fdb9588cab6ab2db2",
+ "size": 5523084,
+ "notes": "隐藏入口修好：点标志（立方体）正中心连点 7 下即可进积分游戏，转盘/轮盘/飞禽走兽都在。安装前核对 SHA256 前后 8 位 57ebcd55…6ab2db2。",
+ "published": "2026-12-17T05:45:00Z"
 }
