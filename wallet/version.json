@@ -1,10 +1,9 @@
 {
- "versionCode": 52,
- "versionName": "0.7.6",
- "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.6-hotfix1.apk",
- "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.6-hotfix1.apk",
- "sha256": "57ebcd55bd3a45f506990b26b8ccef97dfd8b4555c4ad13fdb9588cab6ab2db2",
- "size": 5523084,
- "notes": "隐藏入口修好：点标志（立方体）正中心连点 7 下即可进积分游戏，转盘/轮盘/飞禽走兽都在。安装前核对 SHA256 前后 8 位 57ebcd55…6ab2db2。",
- "published": "2026-12-17T05:45:00Z"
+ "versionCode": 53,
+ "versionName": "0.7.7",
+ "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
+ "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
+ "sha256": "82519b32e97dd05abeb10ba8e881df7db91b3ce2dffde8593483e587e4e17914",
+ "size": 5523163,
+ "notes": "游戏模块修复：标题栏积分、去遮挡浮标与诊断条、押注额显示余额、飞禽走兽重复按钮、转盘降卡顿"
 }
