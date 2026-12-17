@@ -3,7 +3,7 @@
  "versionName": "0.7.7",
  "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
  "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
- "sha256": "82519b32e97dd05abeb10ba8e881df7db91b3ce2dffde8593483e587e4e17914",
+ "sha256": "340c57543278cd6bcac0cc58b45f563c0f9910f8764e4dc3f1d359299951e50c",
  "size": 5523163,
  "notes": "游戏模块修复：标题栏积分、去遮挡浮标与诊断条、押注额显示余额、飞禽走兽重复按钮、转盘降卡顿"
 }
