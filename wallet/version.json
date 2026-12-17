@@ -1,9 +1,9 @@
 {
- "versionCode": 53,
- "versionName": "0.7.7",
- "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
- "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.7.apk",
- "sha256": "340c57543278cd6bcac0cc58b45f563c0f9910f8764e4dc3f1d359299951e50c",
+ "versionCode": 54,
+ "versionName": "0.7.8",
+ "apk": "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.8.apk",
+ "apk_mirror": "https://gh-proxy.com/https://raw.githubusercontent.com/ygg8689/ytx-assets/main/wallet/YTXS-Wallet-0.7.8.apk",
+ "sha256": "c8a0e02a5a91983163c71cab2a5746da698c17414a8406b718bb1e568f7a33a5",
  "size": 5523163,
- "notes": "游戏模块修复：标题栏积分、去遮挡浮标与诊断条、押注额显示余额、飞禽走兽重复按钮、转盘降卡顿"
+ "notes": "加密通讯与语音房归类改版：会话优先、入口分层、说明折叠进按钮；语音房拆为开房/加入/更多三区，两列小按钮"
 }
